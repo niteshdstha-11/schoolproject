@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta tags for character encoding and responsive design -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title of the webpage -->
+    <title>Qin Shi Huang | Record of Ragnarok</title>
+
+    <!-- CSS styling for the entire page -->
+    <style>
+        /* Reset default margins, padding, and box-sizing for all elements */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+   
+        }
+
+        /* Header styling */
+        header {
+            background: rgba(0, 0, 0, 0.8); /* Semi-transparent black background */
+            padding: 20px 0; /* Add padding to the top and bottom */
+            text-align: center; /* Center-align the text */
+            border-bottom: 2px solid #ff4444; /* Red border at the bottom */
+        }
+            body {
+            background-color: #0a0a0a; /* Dark background */
+            color: #e0e0e0; /* Light text for contrast */
+            background-image: url('qinsin99.jpg'); /* Background image */
+            background-blend-mode: lighten; /* Blend mode for the background */
+            background-size: 420px; /* Cover the entire page */
+            background-position: center; /* Center the background image */
+            overflow-x: hidden; /* Hide horizontal overflow */
+        }
+
+        /* Logo styling */
+        .logo {
+            font-size: 36px; /* Large font size */
+            color: #ffcc00; /* Gold color */
+            text-shadow: 2px 2px 4px rgba(255, 0, 0, 0.5); /* Red shadow for a dramatic effect */
+            font-weight: bold; /* Bold text */
+        }
+
+        /* Navigation bar styling */
+        nav {
+            display: flex; /* Use flexbox for alignment */
+            justify-content: center; /* Center the navigation items */
+            gap: 30px; /* Add space between navigation items */
+            padding: 10px 0; /* Add padding to the top and bottom */
+            background: rgba(0, 0, 0, 0.7); /* Semi-transparent black background */
+        }
+
+        /* Navigation links styling */
+        nav a {
+            color: #ff6666; /* Light red color */
+            text-decoration: none; /* Remove underline */
+            font-size: 18px; /* Font size */
+            transition: color 0.3s; /* Smooth color transition on hover */
+        }
+
+        /* Hover effect for navigation links */
+        nav a:hover {
+            color: #ffcc00; /* Change color to gold on hover */
+        }
+
+        /* Hero section styling */
+        .hero {
+            text-align: center; /* Center-align the text */
+            padding: 100px 20px; /* Add padding */
+            background: rgba(0, 0, 0, 0.6); /* Semi-transparent black background */
+        }
+
+        /* Hero heading styling */
+        .hero h1 {
+            font-size: 48px; /* Large font size */
+            color: #ffcc00; /* Gold color */
+            margin-bottom: 20px; /* Add space below the heading */
+            text-shadow: 2px 2px 4px rgba(255, 0, 0, 0.5); /* Red shadow for a dramatic effect */
+        }
+
+        /* Hero paragraph styling */
+        .hero p {
+            font-size: 20px; /* Font size */
+            color: #ff9999; /* Light red color */
+            margin-bottom: 30px; /* Add space below the paragraph */
+        }
+
+        /* Button styling */
+        .btn {
+            display: inline-block; /* Display as an inline block */
+            background: #ff4444; /* Red background */
+            color: white; /* White text */
+            padding: 12px 30px; /* Add padding */
+            text-decoration: none; /* Remove underline */
+            border-radius: 5px; /* Rounded corners */
+            font-size: 18px; /* Font size */
+            transition: background 0.3s; /* Smooth background transition on hover */
+        }
+
+        /* Hover effect for the button */
+        .btn:hover {
+            background: #ff6666; /* Change background color on hover */
+        }
+
+        /* Container styling */
+        .container {
+            max-width: 1200px; /* Maximum width */
+            margin: 0 auto; /* Center the container */
+            padding: 20px; /* Add padding */
+        }
+
+        /* Section styling */
+        section {
+            padding: 60px 20px; /* Add padding */
+            background: rgba(0, 0, 0, 0.7); /* Semi-transparent black background */
+            margin: 20px; /* Add margin */
+            border-radius: 10px; /* Rounded corners */
+            border: 1px solid #ff4444; /* Red border */
+        }
+
+        /* Section title styling */
+        .section-title {
+            text-align: center; /* Center-align the text */
+            font-size: 32px; /* Font size */
+            color: #ffcc00; /* Gold color */
+            margin-bottom: 30px; /* Add space below the title */
+            text-shadow: 1px 1px 2px rgba(255, 0, 0, 0.3); /* Red shadow for a dramatic effect */
+        }
+
+        /* Content grid layout */
+        .content-grid {
+            display: grid; /* Use CSS Grid for layout */
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsive columns */
+            gap: 30px; /* Add space between grid items */
+        }
+
+        /* Card styling */
+        .card {
+            background: rgba(20, 20, 20, 0.8); /* Semi-transparent dark background */
+            padding: 20px; /* Add padding */
+            border-radius: 8px; /* Rounded corners */
+            border-left: 4px solid #ff4444; /* Red left border */
+        }
+
+        /* Card heading styling */
+        .card h3 {
+            color: #ffcc00; /* Gold color */
+            margin-bottom: 15px; /* Add space below the heading */
+        }
+
+        /* Gallery styling */
+        .gallery {
+            display: flex; /* Use flexbox for alignment */
+            justify-content: center; /* Center the images */
+            gap: 20px; /* Add space between images */
+            flex-wrap: wrap; /* Allow images to wrap to the next line */
+            margin: 30px 0; /* Add margin */
+        }
+
+        /* Gallery image styling */
+        .gallery img {
+            width: 250px; /* Image width */
+            height: auto; /* Maintain aspect ratio */
+            border-radius: 8px; /* Rounded corners */
+            border: 2px solid #ffcc00; /* Gold border */
+            transition: transform 0.3s; /* Smooth transform transition on hover */
+        }
+
+        /* Hover effect for gallery images */
+        .gallery img:hover {
+            transform: scale(1.10); /* Scale up the image on hover */
+        }
+
+        /* Footer styling */
+        footer {
+            text-align: center; /* Center-align the text */
+            padding: 30px 20px; /* Add padding */
+            background: rgba(0, 0, 0, 0.8); /* Semi-transparent black background */
+            border-top: 2px solid #001aff; /* Blue border at the top */
+            color: #ff6666; /* Light red color */
+        }
+
+        /* Battle style for special text */
+        .battle-style {
+            color: #ff4444; /* Red color */
+            font-style: italic; /* Italic text */
+            font-weight: bold; /* Bold text */
+        }
+
+        /* Responsive design for smaller screens */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 32px; /* Smaller font size on mobile */
+            }
+            .content-grid {
+                grid-template-columns: 1fr; /* Single column layout on mobile */
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Mute/Unmute Button -->
+    <button id="toggle-sound" onclick="toggleSound()">🔇 Unmute</button>
+    <!-- Header section with logo and navigation -->
+    <header>
+        <div class="logo">👑秦始皇 | Qin Shi Huang</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="biography.html">Biography</a>
+            <a href="powers.html">Powers & Abilities</a>
+            <a href="legacy.html">Legacy</a>
+            <a href="gallery.html">Gallery</a>
+        </nav>
+    </header>
+
+    <!-- Hero section with a call-to-action button -->
+    <section class="hero">
+        <div class="container">
+            <h1>QIN SHI HUANG</h1>
+            <p>The First Emperor of China | Warrior of Ragnarok</p>
+            <a href="biography.html" class="btn">Explore His Story</a>
+        </div>
+    </section>
+
+    <!-- Introduction section -->
+    <section>
+        <div class="container">
+            <h2 class="section-title">Welcome to the World of Qin Shi Huang</h2>
+            <p>
+                This site is dedicated to Qin Shi Huang, the First Emperor of China and a legendary warrior in
+                <span class="battle-style">Record of Ragnarok</span>. Explore his biography, powers, legacy, and more!
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer with copyright information -->
+    <footer>
+        <div class="container">
+            <p>© 2026 Qin Shi Huang | Record of Ragnarok Fan Site</p>
+            <p>Created by Nitesh Stha</p>
+        </div>
+    </footer>
+</body>
+</html>

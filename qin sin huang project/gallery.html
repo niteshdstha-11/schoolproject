@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | Qin Shi Huang</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body{
+    background: linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)), url('bg.jpg');
+    background-size:cover;
+    background-position:center;
+    color:#e0e0e0;
+    overflow-x:hidden;
+}
+
+/* HEADER */
+header{
+    background:rgba(0,0,0,0.8);
+    padding:20px 0;
+    text-align:center;
+    border-bottom:2px solid #ff4444;
+}
+
+.logo{
+    font-size:36px;
+    color:#ffcc00;
+    text-shadow:2px 2px 5px red;
+    font-weight:bold;
+}
+
+/* NAV */
+nav{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:10px 0;
+    background:rgba(0,0,0,0.7);
+}
+
+nav a{
+    color:#ff6666;
+    text-decoration:none;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#ffcc00;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:48px;
+    color:#ffcc00;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:20px;
+    color:#ff9999;
+}
+
+
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:30px;
+    background:rgba(0,0,0,0.8);
+    border-top:2px solid #001aff;
+    color:#ff6666;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .hero h1{
+        font-size:32px;
+    }
+    .slides img{
+        height:250px;
+    }
+}
+/* SLIDER FIXED VERSION */
+.slider {
+    width: 90%;
+    max-width: 900px;
+    margin: 50px auto;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 2px solid #ffcc00;
+    box-shadow: 0 0 30px red;
+}
+
+.slides {
+    display: flex;
+    width: max-content;
+    animation: scroll 20s linear infinite;
+}
+
+.slides img {
+    width: 500px;   /* same as max-width of slider */
+    height: 350px;
+    object-fit: cover;
+}
+
+/* Smooth continuous scroll */
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-2700px);
+    }
+}
+
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">👑秦始皇 | Qin Shi Huang</div>
+    <nav>
+        <a href="index.html">Home</a>
+            <a href="biography.html">Biography</a>
+            <a href="powers.html">Powers & Abilities</a>
+            <a href="legacy.html">Legacy</a>
+            <a href="gallery.html">Gallery</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>GALLERY</h1>
+    <p>Art and Images</p>
+</section>
+
+<div class="slider">
+<div class="slider">
+    <div class="slides">
+
+        <img src="HEV.JPG" alt="Qin Shi Huang Art">
+        <img src="bABY.jpg" alt="Terracotta Army">
+        <img src="PURE.JPG" alt="Terracotta Army">
+        <img src="COO.JPG" alt="Qin Shi Huang Battle">
+        <img src="GAL.jpg" alt="Qin Shi Huang Legacy">
+        <img src="qinsin2.jpg" alt="Qin Shi Huang Portrait">   
+        <img src="qinsin99.jpg" alt="Qin Shi Huang Artwork">
+        <img src="NAK.jpg" alt="Qin Shi Huang Statue">
+        <img src="qinshh.jpg" alt="Qin Shi Huang Painting">
+
+        <!-- duplicate images for smooth loop -->
+             <img src="HEV.JPG" alt="Qin Shi Huang Art">
+        <img src="bABY.jpg" alt="Terracotta Army">
+        <img src="PURE.JPG" alt="Terracotta Army">
+        <img src="COO.JPG" alt="Qin Shi Huang Battle">
+        <img src="GAL.jpg" alt="Qin Shi Huang Legacy">
+        <img src="qinsin2.jpg" alt="Qin Shi Huang Portrait">   
+        <img src="qinsin99.jpg" alt="Qin Shi Huang Artwork">
+        <img src="NAK.jpg" alt="Qin Shi Huang Statue">
+        <img src="qinshh.jpg" alt="Qin Shi Huang Painting">
+
+      
+
+    </div>
+</div>
+
+</div>
+
+<footer>
+    <p>© 2026 Qin Shi Huang | Record of Ragnarok Fan Site</p>
+    <p>Created by Nitesh Stha</p>
+</footer>
+
+</body>
+</html>
